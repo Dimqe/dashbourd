@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Статистики</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="dashboard-grid">
+
+        <article class="card-profile">
+            <div class="profile-info">
+                <img src="assets/images/avatar-femail.png" alt="Avatar" class="profile-avatar">
+                <div>
+                    <p class="profile-report">Report for</p>
+                    <h1 class="profile-name">Jeremy Robson</h1>
+                </div>
+            </div>
+            <nav class="profile-nav">
+                <button class="nav-button" data-timeframe="daily">Daily</button>
+                <button class="nav-button active" data-timeframe="weekly">Weekly</button>
+                <button class="nav-button" data-timeframe="monthly">Monthly</button>
+            </nav>
+        </article>
+
+        <article class="stat-card work" data-activity="work">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Work</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="stat-card play" data-activity="play">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Play</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="stat-card study" data-activity="study">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Study</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="stat-card exercise" data-activity="exercise">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Exercise</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="stat-card social" data-activity="social">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Social</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="stat-card self-care" data-activity="self-care">
+            <div class="stat-card-content">
+                <div class="stat-header">
+                    <h2 class="stat-title">Self Care</h2>
+                    <button class="stat-menu" aria-label="Menu">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjEiIGhlaWdodD0iNSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDg5IDIuNTYxbC0zLjYwMS4wMDJjLS40NzIgMCAuNDcyIDAgMCAwaC0yLjE0M2MxLjQxMyAwLTEuNDEzIDAgMCAwSDguNjQ0Yy0uNDcyIDAgLjQ3MiAwIDAgMEguNTAyYy40NzIgMCAuNDcyIDAgMCAwaDIuMTQyYy0xLjQxMyAwIDEuNDEzIDAgMCAwaDMuNjAzYy40NzIgMCAuNDcyIDAgMCAwIDIuMTQzLTEuNDEzIDAgMS40MTMgMCAwIDAgMy42MDIgMCAuNDcyIDAgLjQ3MiAwIDAgMCAyLjE0MiAwIiBmaWxsPSIjQkJDIUZBIiBmaWxsLXJ1bGU9Im5vbnplcm8iLz48L3N2Zz4=" alt="">
+                    </button>
+                </div>
+                <div class="stat-body">
+                    <p class="current-hours">0hrs</p>
+                    <p class="previous-hours">Last Week - 0hrs</p>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
